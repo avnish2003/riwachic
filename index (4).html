@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riwachic | Handcrafted 925 Silver Jewellery</title>
+<meta name="description" content="Handcrafted 925 sterling silver jewellery by Riwachic. Necklaces, earrings, rings and bracelets crafted by 5th-generation goldsmiths.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF7F0;--ink:#2B1A14;--muted:#5A4A42;--rose:#8E4A3A;--line:#E8DCCD;--tint:#F1E7DB}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Montserrat,sans-serif}
+a{color:var(--ink);text-decoration:none}
+a:hover{color:var(--rose)}
+img{display:block;max-width:100%}
+.serif{font-family:'Playfair Display',Georgia,serif}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.sec{padding-top:80px}
+.ph{background:#EFE4D6;width:100%;height:100%;object-fit:cover}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--rose);text-transform:uppercase}
+.h2{margin:0;font-size:40px;font-weight:600}
+.sub{margin:10px 0 0;color:var(--muted);font-size:15px}
+.center{text-align:center;margin-bottom:36px}
+.btn{display:inline-block;padding:16px 30px;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);cursor:pointer;font-family:inherit;transition:.2s}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-dark:hover{background:var(--rose);border-color:var(--rose);color:#fff}
+.btn-line{background:none;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+.link-u{display:inline-block;border-bottom:1px solid var(--ink);padding-bottom:4px;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.topbar{background:var(--ink);color:#F3E6DA;text-align:center;padding:10px 16px;font-size:12px;letter-spacing:.06em}
+header{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;max-width:1280px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:52px;height:52px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.brand span{font-size:28px;font-weight:600}
+.nav{display:flex;gap:28px}
+.nav a{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.icons{display:flex;align-items:center;gap:4px}
+.ib{position:relative;width:44px;height:44px;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.ib svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6}
+.badge{position:absolute;top:5px;right:3px;background:var(--rose);color:#fff;font-size:10px;font-weight:600;min-width:16px;height:16px;border-radius:8px;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.burger{display:none}
+.hero{display:flex;flex-wrap:wrap;gap:24px;padding-top:32px}
+.hero-txt{flex:1 1 440px;display:flex;flex-direction:column;justify-content:center;gap:22px;padding:40px 8px}
+.hero h1{margin:0;font-size:60px;line-height:1.08;font-weight:600}
+.hero p{margin:0;font-size:16px;line-height:1.7;color:var(--muted);max-width:460px}
+.hero-imgs{flex:1.3 1 520px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hero-imgs figure{margin:0;height:540px;border-radius:4px;overflow:hidden;position:relative}
+.hero-imgs figcaption{position:absolute;left:16px;bottom:16px;background:rgba(251,247,240,.92);padding:8px 14px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.stats{margin-top:32px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:24px;text-align:center}
+.stats b{display:block;font-family:'Playfair Display',serif;font-size:32px;font-weight:600}
+.stats span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cat{display:flex;flex-direction:column;gap:14px}
+.cat .im{aspect-ratio:4/5;border-radius:4px;overflow:hidden}
+.cat img{transition:transform .5s}
+.cat:hover img{transform:scale(1.05)}
+.cat span{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;text-align:center}
+.bs-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px}
+.tabs{display:flex;gap:8px}
+.tab{min-height:44px;padding:0 20px;border:1px solid #CDBBA8;background:none;color:var(--ink);font:600 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.tab.on{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.card{display:flex;flex-direction:column;gap:10px}
+.card .im{position:relative;aspect-ratio:1/1;border-radius:4px;overflow:hidden;background:#F2EAE0}
+.card .tag{position:absolute;top:12px;left:12px;background:var(--cream);padding:4px 10px;font-size:11px;font-weight:600;letter-spacing:.06em}
+.card .wish{position:absolute;top:8px;right:8px;background:var(--cream);border-radius:50%}
+.card .nm{font-size:15px;font-weight:500}
+.price{display:flex;gap:10px;align-items:baseline}
+.price b{font-size:16px}
+.price s{font-size:13px;color:#6B5A50}
+.price i{font-style:normal;font-size:12px;font-weight:600;color:var(--rose)}
+.add{min-height:44px;border:1px solid var(--ink);background:none;font:600 12px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
+.add:hover,.add.done{background:var(--ink);color:var(--cream)}
+.panel{display:none}
+.panel.on{display:grid}
+.gift{display:flex;flex-wrap:wrap;background:var(--ink);color:var(--cream);border-radius:4px;overflow:hidden}
+.gift .im{flex:1 1 480px;min-height:440px}
+.gift .tx{flex:1 1 420px;padding:56px 48px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.gift h2{margin:0;font-size:44px;line-height:1.15;font-weight:600}
+.gift p{margin:0;font-size:15px;line-height:1.7;color:#E8D8C8}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips a{border:1px solid #E8D8C8;color:var(--cream);padding:12px 18px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.chips a:hover{background:var(--cream);color:var(--ink)}
+.btn-cream{background:var(--cream);color:var(--ink);border-color:var(--cream);align-self:flex-start}
+.story{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.story .tx{flex:1 1 420px;display:flex;flex-direction:column;gap:18px}
+.story h2{margin:0;font-size:44px;line-height:1.15;font-weight:600}
+.story p{margin:0;font-size:15px;line-height:1.8;color:var(--muted)}
+.story .im{flex:1 1 480px;height:460px;border-radius:4px;overflow:hidden}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.trust div{display:flex;gap:14px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:4px}
+.trust svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--rose);stroke-width:1.5}
+.trust b{display:block;font-size:14px}
+.trust span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.insta{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.insta a{aspect-ratio:1/1;overflow:hidden;position:relative}
+.insta a:hover img{opacity:.8}
+.news{background:var(--tint);border-radius:4px;padding:48px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.news h2{margin:0;font-size:32px;font-weight:600}
+.news form{flex:1 1 420px;display:flex;flex-wrap:wrap;gap:10px}
+.news input{flex:1 1 240px;min-height:50px;padding:0 16px;border:1px solid #CDBBA8;background:var(--cream);font:14px Montserrat,sans-serif;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+footer{background:var(--ink);color:#E8D8C8;margin-top:80px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;padding:64px 24px 32px}
+.fcol{display:flex;flex-direction:column;gap:10px;font-size:13px}
+.fcol a{color:#E8D8C8}
+.fcol a:hover{color:#fff}
+.fcol h4{margin:0 0 4px;color:var(--cream);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.flogo{width:64px;height:64px;object-fit:contain;background:#fff;padding:4px}
+.fbot{border-top:1px solid #4A3329;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:20px 24px;font-size:12px}
+.toast{position:fixed;left:50%;bottom:24px;opacity:0;pointer-events:none;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--cream);padding:14px 22px;font-size:13px;transition:.3s;z-index:99}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.bento{display:flex;flex-wrap:wrap;gap:16px}
+.bmain{flex:2 1 600px;min-height:620px;border-radius:16px;background-size:cover;background-position:center;padding:48px 44px 32px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+.btx{max-width:560px;display:flex;flex-direction:column;gap:20px}
+.bmain h1{margin:0;font-size:60px;line-height:1.08;font-weight:600;color:#fff}
+.bmain p{margin:0;font-size:17px;line-height:1.7;color:#F7EFE6}
+.bstats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.bstats b{display:block;font-family:'Playfair Display',serif;font-size:28px}
+.bstats span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#F3E6DA}
+.bside{flex:1 1 320px;display:flex;flex-direction:column;gap:16px}
+.btile{flex:1;min-height:300px;border-radius:16px;background-size:cover;background-position:center;padding:16px;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;transition:transform .3s}
+.btile:hover{transform:translateY(-3px)}
+.pill{background:#2B1A14;color:#fff;border-radius:30px;padding:12px 26px;font-weight:600;font-size:15px}
+.selhead{background:#EED9C4;border-radius:8px;padding:24px 16px;text-align:center;margin-bottom:28px}
+.bmain{justify-content:flex-end;padding:48px 44px 44px}
+.btx{gap:18px;max-width:620px}
+.bmain h1{font-size:54px}
+.hslider{flex:1 1 100%;position:relative;min-height:640px;border-radius:16px;overflow:hidden;background:#3a2a22}
+.hslider .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility .9s;background-size:cover;background-position:center;border-radius:0}
+.hslider .slide.on{opacity:1;visibility:visible;z-index:1}
+.hslider .slide .btx{transform:translateY(16px);opacity:0;transition:transform .9s ease .25s,opacity .9s ease .25s}
+.hslider .slide.on .btx{transform:none;opacity:1}
+.hslider h2{margin:0;font-size:54px;line-height:1.08;font-weight:600;color:#fff}
+.hnav{position:absolute;right:28px;bottom:36px;z-index:3;display:flex;gap:10px}
+.harr{width:48px;height:48px;border-radius:50%;border:0;background:rgba(251,247,240,.92);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .3s,transform .3s}
+.harr:hover{background:#fff;transform:scale(1.06)}
+.harr svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.hdots{position:absolute;left:44px;top:32px;z-index:3;display:flex;gap:8px}
+.hdots button{width:28px;height:3px;border:0;padding:0;border-radius:2px;background:rgba(255,255,255,.45);cursor:pointer;transition:background .3s,width .3s}
+.hdots button.on{background:#fff;width:44px}
+.stats{margin-top:16px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.stats div{padding:28px 16px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{color:var(--ink)}
+.cats4 .im{aspect-ratio:3/4;border-radius:12px;position:relative}
+.cats4 .im:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(43,26,20,.18),rgba(43,26,20,0) 40%);pointer-events:none}
+.cats4 img{transition:transform .7s ease,filter .4s}
+.cats4 .cat:hover img{filter:brightness(1.05)}
+.cat span{font-size:24px;margin-top:4px}
+.news2{text-align:center;max-width:640px;margin:0 auto;padding:40px 0 20px}
+.news2 h2{margin:14px 0 0;font-size:48px;font-weight:500;line-height:1.15}
+.news2 h2 em{font-style:italic;color:var(--rose)}
+.news2 p{margin:16px 0 0;color:var(--muted);font-size:15px}
+.news2 form{display:flex;margin-top:36px;border-bottom:1px solid var(--ink)}
+.news2 input{flex:1;min-width:0;border:0;background:none;padding:16px 4px;font:15px Montserrat,sans-serif;color:var(--ink);outline:none}
+.news2 button{border:0;background:none;font:600 12px Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;color:var(--ink);min-height:44px;padding:0 4px}
+.news2 button:hover{color:var(--rose)}
+@media (max-width:640px){.hm{display:none}.hbar{padding:10px 12px;gap:8px}.bmain{padding:28px 20px 20px;min-height:520px}.bmain h1{font-size:36px}.bstats{grid-template-columns:repeat(2,1fr)}.btile{min-height:220px}}
+@media (max-width:1024px){.nav{display:none}.nav.open{display:flex;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--cream);border-bottom:1px solid var(--line)}.nav.open a{padding:16px 24px;border-top:1px solid var(--line)}.burger{display:flex}.grid4,.trust{grid-template-columns:repeat(2,1fr)}.insta{grid-template-columns:repeat(3,1fr)}.fgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.hero h1{font-size:40px}.hero-txt{padding:16px 0}.hero-imgs figure{height:320px}.stats{grid-template-columns:repeat(2,1fr)}.h2,.gift h2,.story h2{font-size:30px}.gift .tx{padding:36px 24px}.gift .im{min-height:280px}.story .im{height:320px}.trust{grid-template-columns:1fr}.brand span{font-size:22px}.brand img{width:42px;height:42px}.sec{padding-top:56px}.grid4{gap:14px}}
+@media (max-width:1024px){.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:640px){.bmain{padding:24px 20px 28px;min-height:520px}.bmain h1{font-size:34px}.news2 h2{font-size:34px}.stats b{font-size:26px}}
+@media (max-width:640px){.hslider{min-height:540px;flex-basis:100%}.hslider h2{font-size:34px}.hnav{right:16px;bottom:24px}.harr{width:42px;height:42px}.hdots{left:20px;top:20px}.hslider .btx{padding-right:0;margin-bottom:56px}}
+</style>
+</head>
+<body>
+
+<div class="topbar">925 Sterling Silver · Free shipping above ₹[X] · COD available across India</div>
+
+<header>
+<div class="hbar">
+<a class="brand" href="#"><img src="https://riwachic.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-03-16-at-14.15.31.jpeg" alt="Riwachic logo"><span class="serif">Riwachic</span></a>
+<nav class="nav" id="nav">
+<a href="#">New in</a><a href="#">Necklaces</a><a href="#">Earrings</a><a href="#">Rings</a><a href="#">Bracelets</a><a href="#">Gifting</a><a href="#">Our story</a>
+</nav>
+<div class="icons">
+<button class="ib" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+<button class="ib hm" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+<button class="ib hm" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+<button class="ib" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge" id="cartCount">0</span></button>
+<button class="ib burger" aria-label="Menu" id="burger"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+</header>
+
+<main>
+<section class="wrap" style="padding-top:24px">
+<div class="bento">
+<div class="hslider" id="hslider" aria-roledescription="carousel" aria-label="Featured collections">
+<div class="bmain slide on" role="group" aria-roledescription="slide" aria-label="1 of 4" style="background-image:linear-gradient(0deg,rgba(43,26,20,.72) 0%,rgba(43,26,20,.35) 38%,rgba(43,26,20,0) 62%),url('https://riwachic.com/wp-content/uploads/2026/08/gemini_generated_image_b5xthkb5xthkb5xt-clean-scaled.png')">
+<div class="btx">
+<div class="eyebrow" style="color:#F3E6DA">Handcrafted 925 silver jewellery</div>
+<h1 class="serif">Timeless Elegance, Crafted for You</h1>
+<p>Discover handcrafted jewellery designed with passion, blending luxury, beauty and sophistication for every occasion.</p>
+<div><a class="btn btn-dark" href="#bestsellers">Shop Collection</a></div>
+</div>
+</div>
+<div class="bmain slide" role="group" aria-roledescription="slide" aria-label="2 of 4" style="background-image:linear-gradient(0deg,rgba(43,26,20,.72) 0%,rgba(43,26,20,.35) 38%,rgba(43,26,20,0) 62%),url('https://riwachic.com/wp-content/uploads/2026/08/gemini_generated_image_qd53t5qd53t5qd53-clean-scaled.png')">
+<div class="btx">
+<div class="eyebrow" style="color:#F3E6DA">Signature rings</div>
+<h2 class="serif">Luxury Jewellery, Designed for You</h2>
+<p>Statement rings and delicate bands in sterling silver, made to be worn every day.</p>
+<div><a class="btn btn-dark" href="#bestsellers">Shop Rings</a></div>
+</div>
+</div>
+<div class="bmain slide" role="group" aria-roledescription="slide" aria-label="3 of 4" style="background-image:linear-gradient(0deg,rgba(43,26,20,.72) 0%,rgba(43,26,20,.35) 38%,rgba(43,26,20,0) 62%),url('https://riwachic.com/wp-content/uploads/2026/08/gemini_generated_image_gxsfg2gxsfg2gxsf-clean-1-2-scaled.png')">
+<div class="btx">
+<div class="eyebrow" style="color:#F3E6DA">New arrivals</div>
+<h2 class="serif">Forever Elegant, Crafted for You</h2>
+<p>Fresh designs in silver and rose gold tones, finished by hand for a lasting shine.</p>
+<div><a class="btn btn-dark" href="#bestsellers">Shop New In</a></div>
+</div>
+</div>
+<div class="bmain slide" role="group" aria-roledescription="slide" aria-label="4 of 4" style="background-image:linear-gradient(0deg,rgba(43,26,20,.72) 0%,rgba(43,26,20,.35) 38%,rgba(43,26,20,0) 62%),url('https://riwachic.com/wp-content/uploads/2026/08/b9c9b52a-9c1c-4ddc-9fac-8f37b719f7f7-1024x409.png')">
+<div class="btx">
+<div class="eyebrow" style="color:#F3E6DA">The gift edit</div>
+<h2 class="serif">Gifts She’ll Treasure Forever</h2>
+<p>Bracelets, rings and pendants wrapped and ready, for birthdays, anniversaries and every celebration.</p>
+<div><a class="btn btn-dark" href="#gifts">Explore Gifts</a></div>
+</div>
+</div>
+<div class="hnav"><button class="harr" id="hprev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="harr" id="hnext" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="hdots" id="hdots"><button class="on" aria-label="Go to slide 1"></button><button aria-label="Go to slide 2"></button><button aria-label="Go to slide 3"></button><button aria-label="Go to slide 4"></button></div>
+</div>
+
+</div>
+<div class="stats"><div><b class="serif">35+</b><span>Years of craft</span></div><div><b class="serif">5th</b><span>Generation goldsmiths</span></div><div><b class="serif">500+</b><span>Designs</span></div><div><b class="serif">30+</b><span>Cities served</span></div></div>
+</section>
+
+<section class="wrap sec">
+<div class="center"><h2 class="h2 serif">Shop by category</h2><p class="sub">Everyday sterling silver, made to layer and gift.</p></div>
+<div class="grid4 cats4">
+<a class="cat" href="https://riwachic.com/product-category/necklace/"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/08/4954fd7e-a132-4d26-acfe-7b97017cbeb8.png" alt="Necklaces" style="object-position:50% 30%"></div><span>Necklaces</span></a>
+<a class="cat" href="#"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/08/gemini_generated_image_b5xthkb5xthkb5xt-clean-scaled.png" alt="Earrings" style="object-position:30% 15%;transform:scale(1.45);transform-origin:30% 18%"></div><span>Earrings</span></a>
+<a class="cat" href="#"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/08/gemini_generated_image_qd53t5qd53t5qd53-clean-scaled.png" alt="Rings" style="object-position:60% 30%"></div><span>Rings</span></a>
+<a class="cat" href="#"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/08/gemini_generated_image_b5xthkb5xthkb5xt-clean-scaled.png" alt="Bracelets" style="object-position:14% 40%;transform:scale(1.6);transform-origin:14% 42%"></div><span>Bracelets</span></a>
+</div>
+</section>
+
+<section class="wrap sec" id="bestsellers">
+<div class="bs-head">
+<div><div class="eyebrow">Shop</div><h2 class="h2 serif">Outstanding Selections</h2><p class="sub">Real products load here automatically from WooCommerce in Elementor.</p></div>
+<div class="tabs" role="tablist">
+<button class="tab on" role="tab" data-t="best">Bestsellers</button>
+<button class="tab" role="tab" data-t="new">New arrivals</button>
+</div>
+</div>
+<div class="grid4 panel on" id="best">
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/d160cee1-4c1a-4a44-aad0-59eca6db2cb0-600x600.jpg" alt="Infinity Buckle Necklace"><span class="tag">BESTSELLER</span></div><a class="nm" href="https://riwachic.com/product/infinity-buckle-necklace/">Infinity Buckle Necklace</a><div class="price"><b>₹3,699</b><s>₹7,999</s><i>54% off</i></div><button class="add">Add to bag</button></div>
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/e8c84182-4019-4d5d-9615-3fa61d92c428-600x600.jpg" alt="Blue Bow Earrings"></div><a class="nm" href="#">Blue Bow Earrings</a><div class="price"><b>₹4,099</b><s>₹12,999</s><i>68% off</i></div><button class="add">Add to bag</button></div>
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/eb750c89-6bcb-4227-90df-ff5c1866924f-1-600x600.jpg" alt="Rose Gold Bow Ring"></div><a class="nm" href="#">Rose Gold Bow Ring</a><div class="price"><b>₹3,999</b><s>₹11,999</s><i>67% off</i></div><button class="add">Add to bag</button></div>
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/46c252f9-f8bb-444e-a40c-f0595c42a220-768x429.jpg" alt="Halo Clover Necklace"></div><a class="nm" href="https://riwachic.com/product/halo-clover-necklace/">Halo Clover Necklace</a><div class="price"><b>₹3,599</b><s>₹9,999</s><i>64% off</i></div><button class="add">Add to bag</button></div>
+</div>
+<div class="grid4 panel" id="new">
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/e8c84182-4019-4d5d-9615-3fa61d92c428-600x600.jpg" alt="Ginkgo Leaf Pendant"><span class="tag">NEW</span></div><a class="nm" href="#">Ginkgo Leaf Pendant</a><div class="price"><b>₹3,199</b><s>₹7,499</s><i>57% off</i></div><button class="add">Add to bag</button></div>
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/d160cee1-4c1a-4a44-aad0-59eca6db2cb0-600x600.jpg" alt="Teddy Charm Pendant"><span class="tag">NEW</span></div><a class="nm" href="#">Teddy Charm Pendant</a><div class="price"><b>₹3,199</b><s>₹8,999</s><i>64% off</i></div><button class="add">Add to bag</button></div>
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/eb750c89-6bcb-4227-90df-ff5c1866924f-1-600x600.jpg" alt="Sapphire Bloom Stud"><span class="tag">NEW</span></div><a class="nm" href="#">Sapphire Bloom Stud</a><div class="price"><b>₹3,699</b><s>₹12,999</s><i>72% off</i></div><button class="add">Add to bag</button></div>
+<div class="card"><div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/46c252f9-f8bb-444e-a40c-f0595c42a220-768x429.jpg" alt="Silver CZ Solitaire Ring"><span class="tag">NEW</span></div><a class="nm" href="#">Silver CZ Solitaire Ring</a><div class="price"><b>₹3,399</b><s>₹9,999</s><i>66% off</i></div><button class="add">Add to bag</button></div>
+</div>
+<div style="text-align:center;margin-top:36px"><a class="link-u" href="#">View all jewellery</a></div>
+</section>
+
+<section class="wrap sec" id="gifts">
+<div class="gift">
+<div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/08/b9c9b52a-9c1c-4ddc-9fac-8f37b719f7f7-1024x409.png" alt="Riwachic gift edit"></div>
+<div class="tx">
+<div class="eyebrow" style="color:#E3B7A3">The gift edit</div>
+<h2 class="serif">Gifts under ₹3,000, wrapped and ready</h2>
+<p>Studs, pendants and rings for birthdays, anniversaries and just-because moments. Every order ships in a Riwachic gift box.</p>
+<div class="chips"><a href="#">For her</a><a href="#">Anniversary</a><a href="#">Birthday</a></div>
+<a class="btn btn-cream" href="#">Shop gifts</a>
+</div>
+</div>
+</section>
+
+<section class="wrap sec">
+<div class="story">
+<div class="tx">
+<div class="eyebrow">Our story</div>
+<h2 class="serif">Five generations of goldsmiths, one modern silver label</h2>
+<p>Riwachic carries 35+ years of family craftsmanship into everyday 925 sterling silver. Each piece is designed in Delhi, finished by hand and made to be worn, layered and gifted.</p>
+<a class="link-u" href="#" style="align-self:flex-start">Read our story</a>
+</div>
+<div class="im"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/08/gemini_generated_image_qd53t5qd53t5qd53-clean-scaled.png" alt="Riwachic craftsmanship"></div>
+</div>
+</section>
+
+<section class="wrap sec">
+<div class="trust">
+<div><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg><p style="margin:0"><b>925 hallmarked silver</b><span>Certified purity on every piece</span></p></div>
+<div><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg><p style="margin:0"><b>Secure payments</b><span>UPI, cards, netbanking, COD</span></p></div>
+<div><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg><p style="margin:0"><b>Easy returns</b><span>[X]-day exchange and returns</span></p></div>
+<div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><p style="margin:0"><b>Pan-India delivery</b><span>Tracked shipping to your door</span></p></div>
+</div>
+</section>
+
+<section class="wrap sec">
+<div class="center" style="margin-bottom:28px"><h2 class="h2 serif">Worn by you</h2><a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--rose)">@riwachic on Instagram</a></div>
+<div class="insta">
+<a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/d160cee1-4c1a-4a44-aad0-59eca6db2cb0-600x600.jpg" alt="Instagram post"></a>
+<a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/e8c84182-4019-4d5d-9615-3fa61d92c428-600x600.jpg" alt="Instagram post"></a>
+<a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/eb750c89-6bcb-4227-90df-ff5c1866924f-1-600x600.jpg" alt="Instagram post"></a>
+<a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/46c252f9-f8bb-444e-a40c-f0595c42a220-768x429.jpg" alt="Instagram post"></a>
+<a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/e8c84182-4019-4d5d-9615-3fa61d92c428-600x600.jpg" alt="Instagram post"></a>
+<a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener"><img class="ph" src="https://riwachic.com/wp-content/uploads/2026/09/d160cee1-4c1a-4a44-aad0-59eca6db2cb0-600x600.jpg" alt="Instagram post"></a>
+</div>
+</section>
+
+<section class="wrap sec">
+<div class="news2"><div class="eyebrow">The Riwachic letter</div><h2 class="serif">Join us &amp; enjoy <em>10% off</em></h2><p>New collections, styling notes and private offers. Never spam.</p>
+<form id="newsForm"><label for="nlEmail" class="sr">Email address</label><input id="nlEmail" type="email" placeholder="Your email address" required><button type="submit">Subscribe</button></form></div>
+</section>
+</main>
+
+<footer>
+<div class="wrap fgrid">
+<div class="fcol"><img class="flogo" src="https://riwachic.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-03-16-at-14.15.31.jpeg" alt="Riwachic logo"><span class="serif" style="font-size:26px;font-weight:600;color:var(--cream)">Riwachic</span><span style="line-height:1.7">A 925 silver jewellery brand from Delhi, India.</span><a href="mailto:care@riwachic.com">care@riwachic.com</a><a href="tel:+918810337410">+91 88103 37410</a></div>
+<div class="fcol"><h4>Shop</h4><a href="#">Necklaces</a><a href="#">Earrings</a><a href="#">Rings</a><a href="#">Bracelets</a><a href="#">Gifting</a></div>
+<div class="fcol"><h4>Help</h4><a href="#">Track order</a><a href="#">Shipping</a><a href="#">Returns and exchange</a><a href="#">Size guide</a><a href="#">Jewellery care</a></div>
+<div class="fcol"><h4>Company</h4><a href="#">About us</a><a href="#">Blog</a><a href="#">FAQ</a><a href="#">Privacy policy</a><a href="#">Terms</a><a href="https://www.instagram.com/riwachic/" target="_blank" rel="noopener">Instagram</a></div>
+</div>
+<div class="wrap fbot"><span>© 2026 RIWACHIC LLP · GSTIN [YOUR GSTIN]</span><span>UPI · Visa · Mastercard · RuPay · COD</span></div>
+</footer>
+
+<div class="toast" id="toast">Added to bag</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+$('#burger').onclick=()=>$('#nav').classList.toggle('open');
+$$('.tab').forEach(t=>t.onclick=()=>{$$('.tab').forEach(x=>x.classList.remove('on'));$$('.panel').forEach(p=>p.classList.remove('on'));t.classList.add('on');$('#'+t.dataset.t).classList.add('on')});
+let n=0,tm;
+function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('show');clearTimeout(tm);tm=setTimeout(()=>e.classList.remove('show'),2000)}
+$$('.add').forEach(b=>b.onclick=()=>{n++;$('#cartCount').textContent=n;b.classList.add('done');b.textContent='Added ✓';toast(b.closest('.card').querySelector('.nm').textContent+' added to bag');setTimeout(()=>{b.classList.remove('done');b.textContent='Add to bag'},1500)});
+$('#newsForm').onsubmit=e=>{e.preventDefault();toast('Thank you! Your 10% code is on its way.');e.target.reset()};
+$$('img').forEach(i=>i.onerror=()=>{i.style.visibility='hidden'});
+
+(function(){const sl=[...document.querySelectorAll('#hslider .slide')],dots=[...document.querySelectorAll('#hdots button')];let i=0,t;
+function go(n){sl[i].classList.remove('on');dots[i].classList.remove('on');i=(n+sl.length)%sl.length;sl[i].classList.add('on');dots[i].classList.add('on')}
+function play(){clearInterval(t);t=setInterval(()=>go(i+1),5000)}
+document.getElementById('hnext').onclick=()=>{go(i+1);play()};document.getElementById('hprev').onclick=()=>{go(i-1);play()};
+dots.forEach((d,k)=>d.onclick=()=>{go(k);play()});
+const h=document.getElementById('hslider');h.onmouseenter=()=>clearInterval(t);h.onmouseleave=play;
+let x0=null;h.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});h.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));play()}x0=null});
+play()})();
+</script>
+</body>
+</html>
